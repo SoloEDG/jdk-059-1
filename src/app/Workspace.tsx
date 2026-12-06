@@ -1,4 +1,4 @@
-import { Aperture, Clapperboard } from 'lucide-react';
+import { Aperture, Clapperboard, ThermometerSun } from 'lucide-react';
 import { FacadePanel } from '../features/facade';
 import { MappingPanel } from '../features/mapping';
 import { MediaPanel } from '../features/media';
@@ -13,7 +13,8 @@ export function Workspace() {
     <header className="masthead">
       <div className="masthead-mark"><Aperture aria-hidden="true" size={23}/></div>
       <div className="title-block"><p>F A Ç A D E &nbsp; S T U D I O</p><h1>幕面 <span>建筑投影映射演出台</span></h1></div>
-      <div className="masthead-meta"><Clapperboard size={18} aria-hidden="true"/>南立面 · 夜间演出</div>
+      <div className="masthead-meta"><Clapperboard size={18} aria-hidden="true"/>南立面 · 夜间演出
+        <button className="subtle" onClick={()=>{location.search='?view=studio';}}><ThermometerSun size={15}/>滤片热排练</button></div>
     </header>
     <div className="console">
       <div className="left-stack">
